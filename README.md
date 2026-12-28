@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm manukam26-netizen 👋
 
-<!--
-**manukam26-netizen/manukam26-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student builder from India, interested in **Biology + Computer Science** — how living systems work, and how software can help people learn and stay safe.
 
-Here are some ideas to get you started:
+## What I'm building
+- **StudySathi / Study Planner** — a study planner for students: subjects, schedule, backlogs, revision flashcards, Pomodoro timer and practical learning guides.
+- **Smart Safety Device** — a safety-focused project exploring how technology can help in emergencies.
+- **Science and creativity** — short educational videos and stories that make hard ideas simple.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+- Biology and computer science fundamentals
+- Web app building and product design
+- Writing clear documentation and READMEs
+
+## Interests
+Health technology · Computational biology · Education tools · AI for learning
+
+> I build the help I wished existed.
